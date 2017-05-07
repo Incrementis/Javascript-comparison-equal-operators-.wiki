@@ -37,7 +37,7 @@ The user interaction part after setting some input values could looks like the c
 
 ![ERROR: No Image found!](https://github.com/Incrementis/Javascript-comparison-equal-operators-/blob/master/wiki_images/Figure1.jpg)
 
-The User given input is compared with _operator 1_ and _2_. The result for operator 2 is always _**false**_, because for the User input in "**comparing.js**" is no conversion done. 
+The User given input is compared with _operator 1_ and _2_. The result for _operator 2_ is always _**false**_, because for the User input in "**comparing.js**" is no conversion done. 
 
 
 To use the project just download the files and execute "**index.html**". Note that all files should be placed in the same folder so that the functionality of the code is guaranteed.
