@@ -30,8 +30,14 @@ _Example 1_ is _**true**_, because operator 1 converts the _**string**_ and the 
 
 Even though both values in _Example 2_ are the same in meaning, they are different in type and that is why the result is _**false**_.
 
-Using operator 1 with mixed types should be avoided, because of clearer purpose of the code.
+Using _operator 1_ with mixed types should be avoided if possible, because of clearer purpose of the code. If it is still used, a explicit conversion should be initialized.
+
+# Content
+The user interaction part after setting some input values could looks like the content as seen below by starting "**index.html**" in a web browser.
+
+![ERROR: No Image found!](https://github.com/Incrementis/Javascript-comparison-equal-operators-/blob/master/wiki_images/Figure1.jpg)
+
+The User given input is compared with _operator 1_ and _2_. The result for operator 2 is always _**false**_, because for the User input in "**comparing.js**" is no conversion done. 
 
 
-STILL IN WORK!
-
+To use the project just download the files and execute "**index.html**". Note that all files should be placed in the same folder so that the functionality of the code is guaranteed.
