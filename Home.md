@@ -30,7 +30,7 @@ _Example 1_ is _**true**_, because operator 1 converts the _**string**_ and the 
 
 Even though both values in _Example 2_ are the same in meaning, they are different in type and that is why the result is _**false**_.
 
-Using _operator 1_ with mixed types should be avoided if possible, because of clearer purpose of the code. If it is still used, a explicit conversion should be initialized.
+Using _operator 1_ with mixed types should be avoided if possible, because of clearer purpose of the code. If it is still used, an explicit conversion should be initialized.
 
 # Content
 The user interaction part, after setting some input values, could looks like the content as seen below by starting "**index.html**" in a web browser.
