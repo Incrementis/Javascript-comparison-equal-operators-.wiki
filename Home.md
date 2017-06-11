@@ -33,7 +33,7 @@ Even though both values in _Example 2_ are the same in meaning, they are differe
 Using _operator 1_ with mixed types should be avoided if possible, because of clearer purpose of the code. If it is still used, an explicit conversion should be initialized.
 
 # Content
-The user interaction part, after setting some input values, could looks like the content as seen below by starting "**index.html**" in a web browser.
+The user interaction part, after setting some input values, could look like the content as seen below by starting "**index.html**" in a web browser.
 
 ![ERROR: No Image found!](https://github.com/Incrementis/Javascript-comparison-equal-operators-/blob/master/wiki_images/Figure1.jpg)
 
