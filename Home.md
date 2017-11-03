@@ -1,5 +1,9 @@
 # Welcome to the Javascript-comparison-equal-operators- wiki!
 
+<sub>This repository is part of a larger <a href="https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript">project!</a></sub>
+
+***
+
 Javascript allows to use a clutch of different [comparisons](https://www.w3schools.com/js/js_comparisons.asp) with the equal operator, but the focus in this project lies in the following operators:  
 
 
