@@ -2,6 +2,9 @@
 
 <sub>This repository is part of a larger <a href="https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript">project!</a></sub>
 
+
+[:arrow_backward: PREVIOUS PROJECT](https://github.com/Incrementis/Javascript-object-and-primitive-strings-/wiki)|
+[NEXT PROJECT  :arrow_forward: ](https://github.com/Incrementis/Javascript-rules-for-equal-to-operator-/wiki)
 ***
 
 Javascript allows to use a clutch of different [comparisons](https://www.w3schools.com/js/js_comparisons.asp) with the equal operator, but the focus in this project lies in the following operators:  
